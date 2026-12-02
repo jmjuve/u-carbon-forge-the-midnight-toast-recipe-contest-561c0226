@@ -1,24 +1,14 @@
-# Midnight Honey-Chilli Cheese Toast
+# The Midnight Toast Recipe Contest
 
-![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/jmjuve/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/rank.svg)
-![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/jmjuve/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/reward.svg)
+[![The Midnight Toast Recipe Contest](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun)
+[![Rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/jmjuve/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/rank.svg)](https://make.fun)
+[![Reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/jmjuve/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/reward.svg)](https://make.fun)
 
-Entry for [The Midnight Toast Recipe Contest](https://make.fun) — one thick slice of white bread, four ordinary pantry ingredients (butter, cheddar, honey, chilli flakes), toasted, topped, and grilled for two minutes into a salty-sweet, gently fiery midnight snack.
+A midnight toast recipe: one slice of bread and at most four ordinary pantry ingredients, turned into the most delicious, inventive, beginner-friendly late-night toast.
 
-## Run it
+This entry is built for [The Midnight Toast Recipe Contest](https://make.fun) on [make.fun](https://make.fun). The program writes the recipe to `entry.txt`.
 
-```sh
-python3 main.py
-```
+## How it works
 
-Writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`).
+Run `main.py` and it writes one short toast recipe to the output file: a single slice of bread, no more than four ordinary pantry ingredients, and quick steps a first-time cook can follow. The recipe is kept vivid and simple on purpose — a midnight snack that sounds irresistible and comes together in minutes, with no special equipment needed.
 
-```sh
-python3 main.py --check
-```
-
-Dry-run validation only: builds the entry and checks it is non-empty and within the 600-character cap, without writing anything.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
